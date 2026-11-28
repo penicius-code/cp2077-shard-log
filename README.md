@@ -1,7 +1,7 @@
 # Shard Log
 
 Every shard you have in one Cyber Engine Tweaks window, newest first, with search and a reading pane, for Cyberpunk 2077. Single-player only.
-Version 1.1.0 | For game version 2.5 | Status: 1.0.0 runs in my game, lightly used so far; 1.1.0 (shard audio) not run in game yet; no written test record
+Version 1.1.0 | For game version 2.5 | Status: 1.0.0 runs in my game, lightly used so far; 1.1.0 (shard audio) tested in game, not extensively
 
 **Download:** [latest release](https://github.com/penicius-code/cp2077-shard-log/releases/latest) (zip; install steps below)
 
@@ -64,8 +64,8 @@ The selected tab, sort order (newest first or A to Z) and category are remembere
 
 | What | Result |
 |---|---|
-| In game, 1.0.0 | Runs in the author's game, lightly used so far (author's statement, 2026-11-24). No written test record. Its test list (sort order and time labels, a newly looted shard on top, read and unread in sync with the journal, search in shard texts, encrypted shards) is still open. |
-| In game, 1.1.0 | Not run in game yet. Unchecked: that AudioXL's `IsPlaying` and `Position` report these recordings correctly (the bottom line and the button state depend on them), and the CET write to the Shard Audio Framework's state fields. |
+| In game, 1.0.0 | Runs in the author's game, lightly used so far (author's statement, 2026-11-24). Tested, not extensively. |
+| In game, 1.1.0 | Tested in game, not extensively. Unchecked: that AudioXL's `IsPlaying` and `Position` report these recordings correctly (the bottom line and the button state depend on them), and the CET write to the Shard Audio Framework's state fields. |
 | Compile | redscript compiles with 0 errors against the full installed script set; the 6 warnings are the same as without the mod. |
 | Mock test | 196 of 196 checks pass with LuaJIT (1.1.0; 1.0.0 had 136), also in CI. 1.1.0 adds checks for the audio tag, play, stop and the playing line. The test covers the ImGui push/pop balance every frame, tabs, sort, the category list, search including the delayed text search, mark read and unread, the New tab keeping just-read shards, encrypted rows, change detection, error back-off, the main menu, a missing redscript part, a collapsed window, 407 shards and the config file. It runs in CI. |
 
@@ -77,7 +77,7 @@ The selected tab, sort order (newest first or A to Z) and category are remembere
 
 ## Known issues
 
-- The journal calls follow the 2.5 game scripts; the mod has only been lightly used in game, with no written test record. If the journal callback does not fire for this kind of system, the window still re-reads on every overlay open and every 30 seconds. A failing call shows a red line in the window and one line in the mod's log; the game keeps running.
+- The journal calls follow the 2.5 game scripts; the mod has only been lightly used in game. If the journal callback does not fire for this kind of system, the window still re-reads on every overlay open and every 30 seconds. A failing call shows a red line in the window and one line in the mod's log; the game keeps running.
 
 ## Engineering notes
 
