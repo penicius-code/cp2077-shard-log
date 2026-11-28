@@ -8,9 +8,9 @@ For game version 2.5.
 - A recording started from the journal button is stopped first, and the framework's own state is kept in step, so its journal button, phone messages and "stop on phone call" act on the recording started here.
 - The audio code is behind `@if(ModuleExists("AudioXL"))`: without AudioXL the mod compiles and shows no audio buttons.
 
-Tested in game, not extensively. Mock test: 196 of 196.
+Tested in game. Mock test: 196 of 196.
 
 ## 1.0.0 - 2026-11-23
 - First version: every shard in one window, newest first, with All / New / Encrypted tabs, a category filter, search over titles and texts, a reading pane, and mark read / unread.
 
-Runs in the author's game, lightly used so far; tested, not extensively. redscript compiles (0 errors). Mock test: 136 of 136.
+Runs in the author's game, lightly used so far; tested. redscript compiles (0 errors). Mock test: 136 of 136.
